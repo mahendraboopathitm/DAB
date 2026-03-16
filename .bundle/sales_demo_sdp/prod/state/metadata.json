@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "config": {
+    "bundle": {
+      "name": "sales_demo_sdp",
+      "target": "prod",
+      "mode": "production",
+      "git": {
+        "bundle_root_path": "."
+      }
+    },
+    "workspace": {
+      "file_path": "/Workspace/Shared/DAB/.bundle/sales_demo_sdp/prod/files"
+    },
+    "resources": {
+      "pipelines": {
+        "dlt_sales_python": {
+          "id": "4a3204f5-317a-4ad5-8a5d-261539229b48",
+          "relative_path": "resources/sales_demo_sdp_pipeline.yml"
+        }
+      }
+    },
+    "presets": {
+      "source_linked_deployment": false
+    }
+  },
+  "extra": {}
+}

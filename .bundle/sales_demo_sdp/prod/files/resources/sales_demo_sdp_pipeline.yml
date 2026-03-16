@@ -1,0 +1,15 @@
+resources:
+  pipelines:
+    dlt_sales_python:
+      id: d06c6709-8b37-4093-b650-7ef21685a3be  # ← this binds to existing pipeline
+      name: sales_demo_sdp_prod
+      catalog: sales
+      target: sales_output
+      continuous: false
+      channel: CURRENT
+      photon: true
+      serverless: true
+
+      libraries:
+        - glob:
+            include: /Workspace/Users/mahendraboopathitm@gmail.com/New Pipeline 2026-03-12 10:08/transformations/**
